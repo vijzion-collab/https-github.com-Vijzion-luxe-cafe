@@ -1,4 +1,4 @@
-# https-github.com-Vijzion-luxe-cafe
+#Vijzion-luxe-cafe
 # Luxe Cafe — Indulgence, Refined.
 
 **Repository Location:** [https://github.com/vijzion-collab/luxe-cafe](https://github.com/vijzion-collab/luxe-cafe)
